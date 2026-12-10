@@ -1,0 +1,10 @@
+numpy
+pandas
+pyarrow
+requests
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+jupyter
+pytest
