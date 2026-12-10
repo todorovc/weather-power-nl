@@ -79,16 +79,4 @@ jupyter notebook notebooks/weather_power_nl.ipynb
 
 See the notebook for the full analysis and its limitations.
 
-## References
-
-- Ember, *European Wholesale Electricity Price Data*. CC BY 4.0.
-- Open-Meteo, *Historical Weather API*. CC BY 4.0.
-- Sensfuß, F., Ragwitz, M., Genoese, M. (2008). The merit-order effect: A detailed analysis
-  of the price effect of renewable electricity generation on spot market prices in Germany.
-  *Energy Policy*, 36(8), 3076–3084.
-- Cludius, J., Hermann, H., Matthes, F. C., Graichen, V. (2014). The merit order effect of wind and
-  photovoltaic electricity generation in Germany 2008–2016. *Energy Economics*, 44, 302–313.
-- Weron, R. (2014). Electricity price forecasting: A review of the state-of-the-art with a look into
-  the future. *International Journal of Forecasting*, 30(4), 1030–1081.
-- James, G., Witten, D., Hastie, T., Tibshirani, R. *An Introduction to Statistical Learning*.
 
