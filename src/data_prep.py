@@ -97,9 +97,9 @@ def add_calendar_features(df: pd.DataFrame, tz: str = "Europe/Amsterdam") -> pd.
     df = df.copy()
     local = df.index.tz_convert(tz)
     df["hour_local"] = local.hour
-    df["dayofweek"] = local.dayofweek
+    df["dayofweek"] = local.day_of_week
     df["month"] = local.month
-    df["is_weekend"] = (local.dayofweek >= 5).astype(int)
+    df["is_weekend"] = (local.day_of_week >= 5).astype(int)
     return df
 
 
