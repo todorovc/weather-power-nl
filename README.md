@@ -92,4 +92,3 @@ See the notebook for the full analysis and its limitations.
   the future. *International Journal of Forecasting*, 30(4), 1030–1081.
 - James, G., Witten, D., Hastie, T., Tibshirani, R. *An Introduction to Statistical Learning*.
 
-The full reference list and a note on the use of AI tools are in Section 9 of the notebook.
