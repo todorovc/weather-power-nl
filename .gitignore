@@ -6,8 +6,9 @@ venv/
 .ipynb_checkpoints/
 .pytest_cache/
 
-# Data (re-downloadable; keep the repo small)
-data/raw/
+# Data: raw CSVs are kept in git so the notebook runs after cloning;
+# the Ember ZIP (all countries) and the merged file are regenerated
+data/raw/ember_zip/
 data/processed/
 
 # OS / editors
